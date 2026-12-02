@@ -16,9 +16,50 @@
  *   about       - Object with: title, description, date, location
  *   category    - Category: "concerts", "editorials", or "others"
  *   hidden      - (optional) If true, hidden from list but accessible via direct link
+ *   perRow      - (optional) Fixed number of photos in every row on desktop and tablet (e.g. 3);
+ *                 phones keep the automatic rows. Use a photo count that divides evenly, or the last row stretches.
  */
 
 const EVENTS = [
+  {
+    id: "bedoes2115-festival-tour-2026",
+    title: "BEDOES 2115 | FESTIVAL TOUR 2026",
+    year: 2026,
+    tags: ["FESTIVAL", "OUTDOOR", "POLAND"],
+    category: "concerts",
+    folder: "Photography_web/Bedoes2115_FestivalTour2026",
+    images: ["1.webp", "2.webp", "3.webp", "4.webp", "5.webp", "6.webp", "7.webp", "8.webp", "9.webp", "10.webp", "11.webp", "12.webp"],
+    columns: 3,
+    perRow: 3,
+    preview: "3.webp",
+    about: {
+      title: "BEDOES 2115 — FESTIVAL TOUR 2026",
+      description: "Summer festival tour documentation for Bedoes 2115: live sets, pyro and confetti, the crowd and backstage.",
+      date: "06–08.2026",
+      location: "Poland"
+    }
+  },
+  {
+    id: "kuqe2115-festival-tour-2026",
+    title: "KUQE 2115 | FESTIVAL TOUR 2026",
+    year: 2026,
+    tags: ["FESTIVAL", "OUTDOOR", "POLAND"],
+    category: "concerts",
+    folder: "Photography_web/Kuqe2115_FestivalTour2026",
+    images: [
+      "1.webp", "2.webp", "3.webp", "4.webp", "5.webp", "6.webp", "7.webp", "8.webp", "9.webp", "10.webp", "11.webp",
+      "12.webp", "13.webp", "14.webp", "15.webp", "16.webp", "17.webp", "18.webp", "19.webp", "20.webp", "21.webp"
+    ],
+    columns: 3,
+    perRow: 3,
+    preview: "15.webp",
+    about: {
+      title: "KUQE 2115 — FESTIVAL TOUR 2026",
+      description: "Summer festival tour documentation for Kuqe 2115: stage, crowd, backstage and instant-film moments from the road.",
+      date: "05–07.2026",
+      location: "Poland"
+    }
+  },
   {
     id: "2115-strefa57",
     title: "2115 | STREFA57",

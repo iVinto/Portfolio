@@ -363,7 +363,9 @@ for (const e of EVENTS) {
   mkdir(path.join(OUT, "work", e.id));
   fs.copyFileSync(path.join(CACHE, "og", `${pr.hash}.jpg`), path.join(OUT, "work", e.id, "og.jpg"));
   const recs = e.images.map(f => rec(`${e.folder}/${f}`));
-  const bandStarts = ROW_BANDS.map(b => rowStarts(recs.map(r => r.w / r.h), b));
+  // perRow (events.js): a fixed number of photos per row on desktop and tablet; phones keep the justified rows.
+  const fixedStarts = n => new Set(recs.map((r, i) => i).filter(i => i > 0 && i % n === 0));
+  const bandStarts = ROW_BANDS.map(b => e.perRow && !b.key.startsWith("p") ? fixedStarts(e.perRow) : rowStarts(recs.map(r => r.w / r.h), b));
   const rowBreak = i => {
     const on = ROW_BANDS.filter((b, k) => bandStarts[k].has(i)).map(b => `--${b.key}:1`);
     return on.length ? `<i class="jb" style="${on.join(";")}"></i>\n` : "";
