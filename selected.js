@@ -14,6 +14,8 @@
  *   focus    - which part of the photo the 4:5 crop keeps, as CSS object-position (optional, default "50% 50%")
  */
 const SELECTED = [
+  { event: "bedoes2115-festival-tour-2026", image: "1.webp", caption: "Bedoes 2115 / Festival Tour 2026" },
+  { event: "kuqe2115-festival-tour-2026", image: "5.webp", caption: "Kuqe 2115 / Festival Tour 2026" },
   { event: "trippie-redd-clout", image: "3.webp", caption: "Trippie Redd / Clout 3.0" },
   { event: "fka-twigs-opener2025", image: "2.webp", caption: "FKA twigs / Open'er" },
   { event: "kuqe2115-nareszcie-w-trasie-vol2", image: "10.webp", caption: "Kuqe 2115 / Tour" },
