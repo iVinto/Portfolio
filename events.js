@@ -31,7 +31,7 @@ const EVENTS = [
     images: ["1.webp", "2.webp", "3.webp", "4.webp", "5.webp", "6.webp", "7.webp", "8.webp", "9.webp", "10.webp", "11.webp", "12.webp"],
     columns: 3,
     perRow: 3,
-    preview: "3.webp",
+    preview: "1.webp",
     about: {
       title: "BEDOES 2115 — FESTIVAL TOUR 2026",
       description: "Summer festival tour documentation for Bedoes 2115: live sets, pyro and confetti, the crowd and backstage.",
@@ -52,7 +52,7 @@ const EVENTS = [
     ],
     columns: 3,
     perRow: 3,
-    preview: "15.webp",
+    preview: "5.webp",
     about: {
       title: "KUQE 2115 — FESTIVAL TOUR 2026",
       description: "Summer festival tour documentation for Kuqe 2115: stage, crowd, backstage and instant-film moments from the road.",
